@@ -651,6 +651,14 @@ DESCRIPTION:Curriculum Evening for English Stream parents to meet teachers and h
 CATEGORIES:ACADEMIC
 END:VEVENT
 BEGIN:VEVENT
+UID:798@bwa-calendar
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261206
+SUMMARY:BWA: or Christmas Jumper Day (First one)
+DESCRIPTION:BWA Festive or Christmas Jumper Day (First one)\n\n🧥 Two Festive Jumper Days: Fri 4th Dec & Thu 10th Dec\n\nChildren can wear their favourite festive or winter jumper on both days in exchange (if possible) for a donation for our fair stalls:\n• 🧸 Toys: Good-condition pre-loved or new toys for the Toy Store\n• 🎁 Tombola Prizes: Jars of sweets/stationery/jam, chocolates, bottles & toiletries (bubble bath, fancy soft drinks), or small child-friendly gifts (ideally under £5)
+CATEGORIES:PTA
+END:VEVENT
+BEGIN:VEVENT
 UID:680@bwa-calendar
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
@@ -737,6 +745,14 @@ DTEND;VALUE=DATE:20261121
 SUMMARY:BWA: CEO Listening Event with Daniel Terry
 DESCRIPTION:An opportunity for parents and carers to meet the new CEO of Quality First Education Trust, Daniel Terry, to discuss school feedback and improvements.\n\nAs the new CEO of Quality First Education Trust, Daniel Terry invites parents and carers to a listening event at Belleville Wix Academy. This is an opportunity to discuss feedback from the summer term questionnaire and share thoughts on school improvements. All parents are welcome to drop in.
 CATEGORIES:COMMUNITY
+END:VEVENT
+BEGIN:VEVENT
+UID:799@bwa-calendar
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261212
+SUMMARY:BWA: or Christmas Jumper Day (Second one)
+DESCRIPTION:BWA Festive or Christmas Jumper Day (Second one)\n\nChildren can wear their favourite festive or winter jumper on both days in exchange (if possible) for a donation for our fair stalls:\n• 🧸 Toys: Good-condition pre-loved or new toys for the Toy Store\n• 🎁 Tombola Prizes: Jars of sweets/stationery/jam, chocolates, bottles & toiletries (bubble bath, fancy soft drinks), or small child-friendly gifts (ideally under £5) \n🍽️ Christmas Lunch\nChristmas themed lunch will also take place on the same day, adding to the festive cheer. \nLet’s make it a day to remember! Thank you for your support in spreading holiday joy!
+CATEGORIES:PTA
 END:VEVENT
 BEGIN:VEVENT
 UID:699@bwa-calendar
