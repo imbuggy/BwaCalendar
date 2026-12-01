@@ -843,6 +843,22 @@ DESCRIPTION:School closed to children for staff training.\n\nINSET Day - school 
 CATEGORIES:ADMIN
 END:VEVENT
 BEGIN:VEVENT
+UID:800@bwa-calendar
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261206
+SUMMARY:BWA: or Christmas Jumper Day (First one)
+DESCRIPTION:BWA Festive or Christmas Jumper Day (First one)\n\n🧥 Two Festive Jumper Days: Fri 4th Dec & Thu 10th Dec\n\nChildren can wear their favourite festive or winter jumper on both days in exchange (if possible) for a donation for our fair stalls:\n• 🧸 Toys: Good-condition pre-loved or new toys for the Toy Store\n• 🎁 Tombola Prizes: Jars of sweets/stationery/jam, chocolates, bottles & toiletries (bubble bath, fancy soft drinks), or small child-friendly gifts (ideally under £5)
+CATEGORIES:PTA
+END:VEVENT
+BEGIN:VEVENT
+UID:801@bwa-calendar
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261212
+SUMMARY:BWA: or Christmas Jumper Day (Second one)
+DESCRIPTION:BWA Festive or Christmas Jumper Day (Second one)\n\nChildren can wear their favourite festive or winter jumper on both days in exchange (if possible) for a donation for our fair stalls:\n• 🧸 Toys: Good-condition pre-loved or new toys for the Toy Store\n• 🎁 Tombola Prizes: Jars of sweets/stationery/jam, chocolates, bottles & toiletries (bubble bath, fancy soft drinks), or small child-friendly gifts (ideally under £5) \n🍽️ Christmas Lunch\nChristmas themed lunch will also take place on the same day, adding to the festive cheer. \nLet’s make it a day to remember! Thank you for your support in spreading holiday joy!
+CATEGORIES:PTA
+END:VEVENT
+BEGIN:VEVENT
 UID:718@bwa-calendar
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261011
