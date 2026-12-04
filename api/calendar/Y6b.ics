@@ -930,4 +930,20 @@ SUMMARY:BWA: PTA Christmas Card Fundraiser -  Online Submission Deadline
 DESCRIPTION:PTA Christmas Card Fundraiser: Online Submission Deadline\n\nTurn your creativity into something special! Our PTA is raising funds by creating personalized Christmas cards, and we need your help. \nHow the Project Works\nTemplates for your artwork will be received before half term. Once you have your template, please follow these four simple steps: \n\nCreate: Draw and create a Christmas artwork. You also have the option to choose a picture that you love.\nScan and Upload: Scan your artwork onto the new app. You will upload the picture from your phone by using the QR code provided on the template you received on Wednesday.\nChoose: Turn your image into a beautiful Christmas card, a gift tag, or more.\nDelivered: Your personalized Christmas gift cards will be delivered back to the school.\n\nImportant Dates and Information \n\nOrder Deadline: All orders must be submitted by the 2nd 9th of November. (Deadline extended!)\nWhere the Money Goes: Funds raised will go to the PTA.\n\nThank you for supporting our school!
 CATEGORIES:PTA
 END:VEVENT
+BEGIN:VEVENT
+UID:807@bwa-calendar
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261206
+SUMMARY:BWA: or Christmas Jumper Day (First one)
+DESCRIPTION:BWA Festive or Christmas Jumper Day (First one)\n\n🧥 Two Festive Jumper Days: Fri 4th Dec & Thu 10th Dec\n\nChildren can wear their favourite festive or winter jumper on both days in exchange (if possible) for a donation for our fair stalls:\n• 🧸 Toys: Good-condition pre-loved or new toys for the Toy Store\n• 🎁 Tombola Prizes: Jars of sweets/stationery/jam, chocolates, bottles & toiletries (bubble bath, fancy soft drinks), or small child-friendly gifts (ideally under £5)
+CATEGORIES:PTA
+END:VEVENT
+BEGIN:VEVENT
+UID:808@bwa-calendar
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261212
+SUMMARY:BWA: or Christmas Jumper Day (Second one)
+DESCRIPTION:BWA Festive or Christmas Jumper Day (Second one)\n\nChildren can wear their favourite festive or winter jumper on both days in exchange (if possible) for a donation for our fair stalls:\n• 🧸 Toys: Good-condition pre-loved or new toys for the Toy Store\n• 🎁 Tombola Prizes: Jars of sweets/stationery/jam, chocolates, bottles & toiletries (bubble bath, fancy soft drinks), or small child-friendly gifts (ideally under £5) \n🍽️ Christmas Lunch\nChristmas themed lunch will also take place on the same day, adding to the festive cheer. \nLet’s make it a day to remember! Thank you for your support in spreading holiday joy!
+CATEGORIES:PTA
+END:VEVENT
 END:VCALENDAR
